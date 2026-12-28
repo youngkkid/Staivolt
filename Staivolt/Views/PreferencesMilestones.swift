@@ -41,7 +41,7 @@ struct StaivoltPreferences:View{
                 Button { policy = .offline } label: { Text("Read offline").frame(minHeight:44,alignment:.leading).contentShape(Rectangle()) }.font(.subheadline).accessibilityIdentifier("privacyPolicyOffline")
                 Text("The optional online page opens when selected. The bundled policy is available offline.").font(.caption).foregroundStyle(Night.muted)
             }
-            Text("Staivolt · Version 1.0").font(.footnote).foregroundStyle(Night.muted)
+            Text("Staivolt · Version \(Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "")").font(.footnote).foregroundStyle(Night.muted)
         }.navigationBarTitleDisplayMode(.inline)
         .sheet(item:$policy){PrivacyPolicyScreen(startOnline:$0 == .online)}
     }

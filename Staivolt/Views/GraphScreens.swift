@@ -17,6 +17,11 @@ struct ConstellationScreen:View{
                 Button{creating=true}label:{Label("New topic",systemImage:"plus.circle")}.buttonStyle(PulseButton()).disabled(store.protected || store.board.topics.count>=StudyBoard.maxTopics).accessibilityIdentifier("newTopic")
                 if store.board.topics.count>=StudyBoard.maxTopics{Text("36-topic limit reached. Delete a topic to create another.").font(.caption).foregroundStyle(Night.muted)}
                 NavigationLink{RoutePlanner()}label:{Label("Study route planner",systemImage:"arrow.triangle.branch").font(.headline).frame(minHeight:44)}.accessibilityIdentifier("openPlanner")
+                NavigationLink { TopicSearchScreen() } label: {
+                    Label("Find topics", systemImage: "magnifyingglass")
+                        .font(.headline).frame(minHeight: 44)
+                }
+                .accessibilityIdentifier("findTopics")
                 Picker("Board view",selection:$store.preferredMode){ForEach(BoardMode.allCases){Text($0.rawValue).tag($0)}}.pickerStyle(.segmented).accessibilityIdentifier("boardMode")
                 if store.board.topics.isEmpty{EmptySignal(title:"A quiet sky",detail:"Create your first topic, then link another concept as its prerequisite.",icon:"sparkle")}
                 else if store.preferredMode == .graph && !typeSize.isAccessibilitySize{StringMap(board:store.board)}
@@ -49,6 +54,34 @@ struct ConstellationScreen:View{
         VStack(alignment:.leading){Text("\(store.board.clusters)").font(.title.monospacedDigit().bold()).accessibilityIdentifier("clusterCount");Text("Clusters").font(.caption).foregroundStyle(Night.muted)}
     }
 }
+private struct TopicSearchScreen: View {
+    @EnvironmentObject private var store: BoardStore
+    @State private var query = ""
+
+    var body: some View {
+        let term = query.trimmingCharacters(in: .whitespacesAndNewlines)
+        let matches = store.board.sorted.filter {
+            term.isEmpty || $0.title.localizedStandardContains(term) || $0.subject.localizedStandardContains(term)
+        }
+        NightPage {
+            if matches.isEmpty {
+                EmptySignal(title: term.isEmpty ? "No topics yet" : "No matching topics",
+                            detail: term.isEmpty ? "Create a topic on your board first." : "Try another topic name or subject.",
+                            icon: "magnifyingglass")
+            }
+            ForEach(matches) { topic in
+                NavigationLink { TopicDossier(id: topic.id) } label: {
+                    TopicRow(topic: topic, board: store.board)
+                }
+                .buttonStyle(.plain)
+            }
+        }
+        .navigationTitle("Find topics").navigationBarTitleDisplayMode(.inline)
+        .searchable(text: $query, placement: .navigationBarDrawer(displayMode: .always),
+                    prompt: "Topic or subject")
+    }
+}
+
 struct TopicRow:View{
     let topic:Topic,board:StudyBoard
     var body:some View{

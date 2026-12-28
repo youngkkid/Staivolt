@@ -1,71 +1,613 @@
 // !$*UTF8*$!
-{archiveVersion=1; classes={}; objectVersion=56; objects={
-E4D0460D9A5011AC2068924D = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/PrivacyPolicyScreen.swift"; sourceTree="<group>"; };
-E61EC555967A8182E015FA66 = {isa=PBXBuildFile; fileRef=E4D0460D9A5011AC2068924D;};
-6A2C98FEA64C8CAAACE43028 = {isa=PBXFileReference; lastKnownFileType=text.html; path="PrivacyPolicy.html"; sourceTree="<group>"; };
-456C6E04F6686E78884017A6 = {isa=PBXBuildFile; fileRef=6A2C98FEA64C8CAAACE43028;};
-DDE8E911624C8697E22181AE = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="AppDelegate.swift"; sourceTree="<group>"; };
-C929ABAAABCAB85521EE0179 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Models/StudyGraph.swift"; sourceTree="<group>"; };
-F8143382E6FD44B2F53F2919 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="StaivoltApp.swift"; sourceTree="<group>"; };
-4C8CB00FF41524412AF689DA = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="ViewModels/BoardStore.swift"; sourceTree="<group>"; };
-15BC286CAEA284E061C22D51 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/PreferencesMilestones.swift"; sourceTree="<group>"; };
-C84B902C373C4CAD77FFD9CE = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/TopicScreens.swift"; sourceTree="<group>"; };
-97245AE63D12D7B7127D2BDA = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/ConstellationDesign.swift"; sourceTree="<group>"; };
-6DEEF7B3AAD98676C84FD2E9 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Views/GraphScreens.swift"; sourceTree="<group>"; };
-98294DAA55FC2405DA21F1FE = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="Services/Storage.swift"; sourceTree="<group>"; };
-D234FD0AD94C716A91C3DC5A = {isa=PBXFileReference; lastKnownFileType=folder.assetcatalog; path="Assets.xcassets"; sourceTree="<group>"; };
-1753D33EA11DAE2D3DB61755 = {isa=PBXFileReference; lastKnownFileType=text.xml; path="PrivacyInfo.xcprivacy"; sourceTree="<group>"; };
-45983CB9C999E99587130D9C = {isa=PBXFileReference; lastKnownFileType=text.plist.xml; path="Info.plist"; sourceTree="<group>"; };
-00A1811D9871F273F1EE9C45 = {isa=PBXGroup; children=(E4D0460D9A5011AC2068924D,6A2C98FEA64C8CAAACE43028,DDE8E911624C8697E22181AE,C929ABAAABCAB85521EE0179,F8143382E6FD44B2F53F2919,4C8CB00FF41524412AF689DA,15BC286CAEA284E061C22D51,C84B902C373C4CAD77FFD9CE,97245AE63D12D7B7127D2BDA,6DEEF7B3AAD98676C84FD2E9,98294DAA55FC2405DA21F1FE,D234FD0AD94C716A91C3DC5A,1753D33EA11DAE2D3DB61755,45983CB9C999E99587130D9C,); path="Staivolt"; sourceTree="<group>";};
-64A15978F2FFBD1F4B19CC35 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="StudyGraphTests.swift"; sourceTree="<group>"; };
-D33117DED7E2E9AACC73FFB1 = {isa=PBXFileReference; lastKnownFileType=sourcecode.swift; path="StaivoltUITests.swift"; sourceTree="<group>"; };
-3ED12F16A3530EC33DEE30F9 = {isa=PBXGroup; children=(64A15978F2FFBD1F4B19CC35,); path="StaivoltTests"; sourceTree="<group>";};
-C5D842989739E1BE7A29E888 = {isa=PBXGroup; children=(D33117DED7E2E9AACC73FFB1,); path="StaivoltUITests"; sourceTree="<group>";};
-6FD1C1F42815FB253F7D08CF = {isa=PBXFileReference; explicitFileType=wrapper.application; includeInIndex=0; path=Staivolt.app; sourceTree=BUILT_PRODUCTS_DIR;};
-6EF02708E7D0FB43702B1D6A = {isa=PBXFileReference; explicitFileType=wrapper.cfbundle; includeInIndex=0; path=StaivoltTests.xctest; sourceTree=BUILT_PRODUCTS_DIR;};
-54956443C53D7438E84CF715 = {isa=PBXFileReference; explicitFileType=wrapper.cfbundle; includeInIndex=0; path=StaivoltUITests.xctest; sourceTree=BUILT_PRODUCTS_DIR;};
-304168DDCE8BECAAF2438D0C = {isa=PBXGroup; children=(6FD1C1F42815FB253F7D08CF,6EF02708E7D0FB43702B1D6A,54956443C53D7438E84CF715,);  sourceTree="<group>";};
-AC6B93B9D3A2DBDF1441844D = {isa=PBXGroup; children=(00A1811D9871F273F1EE9C45,3ED12F16A3530EC33DEE30F9,C5D842989739E1BE7A29E888,304168DDCE8BECAAF2438D0C,);  sourceTree="<group>";};
-5EE41267513017F3F54089E3 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";}; name=Debug;};
-A8443FA756617E0037C8E1A4 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";}; name=Release;};
-7EB19F6608F7613F8307799F = {isa=XCConfigurationList; buildConfigurations=(5EE41267513017F3F54089E3,A8443FA756617E0037C8E1A4,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-8A6BAFB616BB630D4C461DB9 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; PRODUCT_NAME="Staivolt"; PRODUCT_BUNDLE_IDENTIFIER="com.lapismandolin.bluestring"; ASSETCATALOG_COMPILER_APPICON_NAME="AppIcon"; INFOPLIST_FILE="Staivolt/Info.plist"; GENERATE_INFOPLIST_FILE="NO"; MARKETING_VERSION="1.0"; CURRENT_PROJECT_VERSION="1"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";SUPPORTS_MACCATALYST=NO; SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD=NO; SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD=NO; }; name=Debug;};
-6B77810B160CF07112185944 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; PRODUCT_NAME="Staivolt"; PRODUCT_BUNDLE_IDENTIFIER="com.lapismandolin.bluestring"; ASSETCATALOG_COMPILER_APPICON_NAME="AppIcon"; INFOPLIST_FILE="Staivolt/Info.plist"; GENERATE_INFOPLIST_FILE="NO"; MARKETING_VERSION="1.0"; CURRENT_PROJECT_VERSION="1"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";SUPPORTS_MACCATALYST=NO; SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD=NO; SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD=NO; }; name=Release;};
-F078CF28DACEF79003FE7096 = {isa=XCConfigurationList; buildConfigurations=(8A6BAFB616BB630D4C461DB9,6B77810B160CF07112185944,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-24E80FED0A2FE303BEA782C0 = {isa=PBXBuildFile; fileRef=DDE8E911624C8697E22181AE;};
-A9D282BCE383020FC929E7BB = {isa=PBXBuildFile; fileRef=C929ABAAABCAB85521EE0179;};
-1D0F22CBE900188183E528F1 = {isa=PBXBuildFile; fileRef=F8143382E6FD44B2F53F2919;};
-C74B311BD2152D7CB5606B79 = {isa=PBXBuildFile; fileRef=4C8CB00FF41524412AF689DA;};
-11C478811FBA8F1899617919 = {isa=PBXBuildFile; fileRef=15BC286CAEA284E061C22D51;};
-DE0724BAEE6D2B4B96E2A8D0 = {isa=PBXBuildFile; fileRef=C84B902C373C4CAD77FFD9CE;};
-B5A97E4ECFBE85FC73BC5740 = {isa=PBXBuildFile; fileRef=97245AE63D12D7B7127D2BDA;};
-72EC7693B3D02A528CF32F6C = {isa=PBXBuildFile; fileRef=6DEEF7B3AAD98676C84FD2E9;};
-46476D96B94F543FF842DE20 = {isa=PBXBuildFile; fileRef=98294DAA55FC2405DA21F1FE;};
-F8D5BEC7429C67D4ECB3E181 = {isa=PBXSourcesBuildPhase; buildActionMask=2147483647; files=(E61EC555967A8182E015FA66,24E80FED0A2FE303BEA782C0,A9D282BCE383020FC929E7BB,1D0F22CBE900188183E528F1,C74B311BD2152D7CB5606B79,11C478811FBA8F1899617919,DE0724BAEE6D2B4B96E2A8D0,B5A97E4ECFBE85FC73BC5740,72EC7693B3D02A528CF32F6C,46476D96B94F543FF842DE20,); runOnlyForDeploymentPostprocessing=0;};
-08BC6610351F9AFD07079B99 = {isa=PBXFrameworksBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-17F9869E9E1B12A421041BB3 = {isa=PBXBuildFile; fileRef=D234FD0AD94C716A91C3DC5A;};
-80B5EFF27D2A55E7AC3ADBBF = {isa=PBXBuildFile; fileRef=1753D33EA11DAE2D3DB61755;};
-2F31C3BB87843D4ABB7F96D4 = {isa=PBXResourcesBuildPhase; buildActionMask=2147483647; files=(456C6E04F6686E78884017A6,17F9869E9E1B12A421041BB3,80B5EFF27D2A55E7AC3ADBBF,); runOnlyForDeploymentPostprocessing=0;};
-4D87E15FF9E727C249962669 = {isa=PBXNativeTarget; buildConfigurationList=F078CF28DACEF79003FE7096; buildPhases=(F8D5BEC7429C67D4ECB3E181,08BC6610351F9AFD07079B99,2F31C3BB87843D4ABB7F96D4,); buildRules=(); dependencies=(); name=Staivolt; productName=Staivolt; productReference=6FD1C1F42815FB253F7D08CF; productType="com.apple.product-type.application";};
-52458AE24133D9AD48A0C9BB = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.lapismandolin.bluestring.tests"; TEST_HOST="$(BUILT_PRODUCTS_DIR)/Staivolt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Staivolt"; BUNDLE_LOADER="$(TEST_HOST)"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";}; name=Debug;};
-FE725D6F64262A8F6395FF72 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.lapismandolin.bluestring.tests"; TEST_HOST="$(BUILT_PRODUCTS_DIR)/Staivolt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Staivolt"; BUNDLE_LOADER="$(TEST_HOST)"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";}; name=Release;};
-73D51D9D2968579FF0E55CCF = {isa=XCConfigurationList; buildConfigurations=(52458AE24133D9AD48A0C9BB,FE725D6F64262A8F6395FF72,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-260C05AEF01973B0D973CF0A = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.lapismandolin.bluestring.uitests"; TEST_TARGET_NAME="Staivolt"; SWIFT_ACTIVE_COMPILATION_CONDITIONS="DEBUG"; SWIFT_OPTIMIZATION_LEVEL="-Onone"; ENABLE_TESTABILITY="YES"; GCC_PREPROCESSOR_DEFINITIONS="DEBUG=1";}; name=Debug;};
-DAC9011AD3A6B18FCA2795B6 = {isa=XCBuildConfiguration; buildSettings={SDKROOT="iphoneos"; IPHONEOS_DEPLOYMENT_TARGET="18.0"; SWIFT_VERSION="5.0"; CLANG_ENABLE_MODULES="YES"; SUPPORTED_PLATFORMS="iphoneos iphonesimulator"; TARGETED_DEVICE_FAMILY="1"; ENABLE_USER_SCRIPT_SANDBOXING="YES"; GENERATE_INFOPLIST_FILE="YES"; PRODUCT_NAME="$(TARGET_NAME)"; CODE_SIGN_STYLE="Automatic"; LD_RUNPATH_SEARCH_PATHS="$(inherited) @executable_path/Frameworks @loader_path/Frameworks"; PRODUCT_BUNDLE_IDENTIFIER="com.lapismandolin.bluestring.uitests"; TEST_TARGET_NAME="Staivolt"; SWIFT_COMPILATION_MODE="wholemodule"; SWIFT_OPTIMIZATION_LEVEL="-O";}; name=Release;};
-767804281886BDD1A2FC5815 = {isa=XCConfigurationList; buildConfigurations=(260C05AEF01973B0D973CF0A,DAC9011AD3A6B18FCA2795B6,); defaultConfigurationIsVisible=0; defaultConfigurationName=Release;};
-497F83DAF0D7C0C840C90D73 = {isa=PBXBuildFile; fileRef=64A15978F2FFBD1F4B19CC35;};
-85A238129304B41CEEA278F4 = {isa=PBXSourcesBuildPhase; buildActionMask=2147483647; files=(497F83DAF0D7C0C840C90D73,); runOnlyForDeploymentPostprocessing=0;};
-5111C2858456686D4CC79CEE = {isa=PBXFrameworksBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-11697B8C7C01343F91EC68EE = {isa=PBXResourcesBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-7EB89D813191627DE515DA9F = {isa=PBXContainerItemProxy; containerPortal=5C68A2DECE7D1CFC355A6C64; proxyType=1; remoteGlobalIDString=4D87E15FF9E727C249962669; remoteInfo=Staivolt;};
-2865D94C3EC55877860F0204 = {isa=PBXTargetDependency; target=4D87E15FF9E727C249962669; targetProxy=7EB89D813191627DE515DA9F;};
-83C90AFD426C9A92D60D9D1E = {isa=PBXNativeTarget; buildConfigurationList=73D51D9D2968579FF0E55CCF; buildPhases=(85A238129304B41CEEA278F4,5111C2858456686D4CC79CEE,11697B8C7C01343F91EC68EE,); buildRules=(); dependencies=(2865D94C3EC55877860F0204,); name=StaivoltTests; productName=StaivoltTests; productReference=6EF02708E7D0FB43702B1D6A; productType="com.apple.product-type.bundle.unit-test";};
-F0C801BDBB49E9D7F80197E2 = {isa=PBXBuildFile; fileRef=D33117DED7E2E9AACC73FFB1;};
-318577E13B9CFACE2E177F3E = {isa=PBXSourcesBuildPhase; buildActionMask=2147483647; files=(F0C801BDBB49E9D7F80197E2,); runOnlyForDeploymentPostprocessing=0;};
-FA26C82B6345D02E3C1DEBD6 = {isa=PBXFrameworksBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-A08C8C3B1E2494E7C490D99F = {isa=PBXResourcesBuildPhase; buildActionMask=2147483647; files=(); runOnlyForDeploymentPostprocessing=0;};
-C13BC8B57FDDF72EEB1E77D9 = {isa=PBXContainerItemProxy; containerPortal=5C68A2DECE7D1CFC355A6C64; proxyType=1; remoteGlobalIDString=4D87E15FF9E727C249962669; remoteInfo=Staivolt;};
-29480847580E1E3EC165CECF = {isa=PBXTargetDependency; target=4D87E15FF9E727C249962669; targetProxy=C13BC8B57FDDF72EEB1E77D9;};
-0AE4542775FA67465AEC1300 = {isa=PBXNativeTarget; buildConfigurationList=767804281886BDD1A2FC5815; buildPhases=(318577E13B9CFACE2E177F3E,FA26C82B6345D02E3C1DEBD6,A08C8C3B1E2494E7C490D99F,); buildRules=(); dependencies=(29480847580E1E3EC165CECF,); name=StaivoltUITests; productName=StaivoltUITests; productReference=54956443C53D7438E84CF715; productType="com.apple.product-type.bundle.ui-testing";};
-5C68A2DECE7D1CFC355A6C64 = {isa=PBXProject; attributes={LastUpgradeCheck=2730; TargetAttributes={4D87E15FF9E727C249962669={CreatedOnToolsVersion=27.3;};83C90AFD426C9A92D60D9D1E={CreatedOnToolsVersion=27.3; TestTargetID=4D87E15FF9E727C249962669;};0AE4542775FA67465AEC1300={CreatedOnToolsVersion=27.3; TestTargetID=4D87E15FF9E727C249962669;};};}; buildConfigurationList=7EB19F6608F7613F8307799F; compatibilityVersion="Xcode 14.0"; developmentRegion=en; hasScannedForEncodings=0; knownRegions=(en,Base); mainGroup=AC6B93B9D3A2DBDF1441844D; productRefGroup=304168DDCE8BECAAF2438D0C; projectDirPath=""; projectRoot=""; targets=(4D87E15FF9E727C249962669,83C90AFD426C9A92D60D9D1E,0AE4542775FA67465AEC1300,);};
-}; rootObject=5C68A2DECE7D1CFC355A6C64;}
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		745A79AF98A444E8AE8D3426 /* Services/StudyAccess/StudySessionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79D6674644714838B163BAB4 /* Services/StudyAccess/StudySessionStore.swift */; };
+		052441E0FC3F4789996FDDD1 /* Services/StudyAccess/ReferenceWebSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15387DB215D14B2C994308FD /* Services/StudyAccess/ReferenceWebSettings.swift */; };
+		A0183CB392A04D7B81437D91 /* Services/StudyAccess/StudyRegistrationSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6F0A1320B1E481D8DD66272 /* Services/StudyAccess/StudyRegistrationSettings.swift */; };
+		E62189B1240E4F8D96EAA6F9 /* Services/StudyAccess/StudyRegistrationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9E20C34A5864B44896D9BE7 /* Services/StudyAccess/StudyRegistrationService.swift */; };
+		5CACF50B1E1341CD95E54A8B /* Services/StudyAccess/StudyRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9177E0509827464183D51566 /* Services/StudyAccess/StudyRouter.swift */; };
+		A0C8B3F0C1414E76B277E369 /* Services/StudyAccess/StudyDecisionStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A87EBC31124D28B1C295E1 /* Services/StudyAccess/StudyDecisionStore.swift */; };
+		29D30F8B51484751BA76E8A4 /* Views/ReferenceBrowser/StudyLaunchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4ACE5C03CE84A30A72617A4 /* Views/ReferenceBrowser/StudyLaunchScreen.swift */; };
+		DBE6AA3F50F048A288A985BB /* Views/ReferenceBrowser/ReferenceBrowserScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32BC1AF52CD64D569C6C3237 /* Views/ReferenceBrowser/ReferenceBrowserScreen.swift */; };
+		E76022BCF6A9407C993536BD /* Views/ReferenceBrowser/ReferenceExternalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4ACF6B3073414D3B8AB16CCD /* Views/ReferenceBrowser/ReferenceExternalLinks.swift */; };
+		BB18D32063B745AE9B0AD7D5 /* Resources/ReferenceBrowserResources.bundle in Resources */ = {isa = PBXBuildFile; fileRef = F64EE0209819462680F3B973 /* Resources/ReferenceBrowserResources.bundle */; };
+		11C478811FBA8F1899617919 /* Views/PreferencesMilestones.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15BC286CAEA284E061C22D51 /* Views/PreferencesMilestones.swift */; };
+		17F9869E9E1B12A421041BB3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = D234FD0AD94C716A91C3DC5A /* Assets.xcassets */; };
+		1D0F22CBE900188183E528F1 /* StaivoltApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8143382E6FD44B2F53F2919 /* StaivoltApp.swift */; };
+		24E80FED0A2FE303BEA782C0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDE8E911624C8697E22181AE /* AppDelegate.swift */; };
+		456C6E04F6686E78884017A6 /* PrivacyPolicy.html in Resources */ = {isa = PBXBuildFile; fileRef = 6A2C98FEA64C8CAAACE43028 /* PrivacyPolicy.html */; };
+		46476D96B94F543FF842DE20 /* Services/Storage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 98294DAA55FC2405DA21F1FE /* Services/Storage.swift */; };
+		497F83DAF0D7C0C840C90D73 /* StudyGraphTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64A15978F2FFBD1F4B19CC35 /* StudyGraphTests.swift */; };
+		72EC7693B3D02A528CF32F6C /* Views/GraphScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DEEF7B3AAD98676C84FD2E9 /* Views/GraphScreens.swift */; };
+		80B5EFF27D2A55E7AC3ADBBF /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 1753D33EA11DAE2D3DB61755 /* PrivacyInfo.xcprivacy */; };
+		A9D282BCE383020FC929E7BB /* Models/StudyGraph.swift in Sources */ = {isa = PBXBuildFile; fileRef = C929ABAAABCAB85521EE0179 /* Models/StudyGraph.swift */; };
+		B5A97E4ECFBE85FC73BC5740 /* Views/ConstellationDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97245AE63D12D7B7127D2BDA /* Views/ConstellationDesign.swift */; };
+		C74B311BD2152D7CB5606B79 /* ViewModels/BoardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4C8CB00FF41524412AF689DA /* ViewModels/BoardStore.swift */; };
+		DE0724BAEE6D2B4B96E2A8D0 /* Views/TopicScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = C84B902C373C4CAD77FFD9CE /* Views/TopicScreens.swift */; };
+		E61EC555967A8182E015FA66 /* Views/PrivacyPolicyScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4D0460D9A5011AC2068924D /* Views/PrivacyPolicyScreen.swift */; };
+		F0C801BDBB49E9D7F80197E2 /* StaivoltUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D33117DED7E2E9AACC73FFB1 /* StaivoltUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7EB89D813191627DE515DA9F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5C68A2DECE7D1CFC355A6C64 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4D87E15FF9E727C249962669;
+			remoteInfo = Staivolt;
+		};
+		C13BC8B57FDDF72EEB1E77D9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5C68A2DECE7D1CFC355A6C64 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4D87E15FF9E727C249962669;
+			remoteInfo = Staivolt;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		79D6674644714838B163BAB4 /* Services/StudyAccess/StudySessionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/StudyAccess/StudySessionStore.swift"; sourceTree = "<group>"; };
+		15387DB215D14B2C994308FD /* Services/StudyAccess/ReferenceWebSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/StudyAccess/ReferenceWebSettings.swift"; sourceTree = "<group>"; };
+		D6F0A1320B1E481D8DD66272 /* Services/StudyAccess/StudyRegistrationSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/StudyAccess/StudyRegistrationSettings.swift"; sourceTree = "<group>"; };
+		A9E20C34A5864B44896D9BE7 /* Services/StudyAccess/StudyRegistrationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/StudyAccess/StudyRegistrationService.swift"; sourceTree = "<group>"; };
+		9177E0509827464183D51566 /* Services/StudyAccess/StudyRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/StudyAccess/StudyRouter.swift"; sourceTree = "<group>"; };
+		26A87EBC31124D28B1C295E1 /* Services/StudyAccess/StudyDecisionStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Services/StudyAccess/StudyDecisionStore.swift"; sourceTree = "<group>"; };
+		E4ACE5C03CE84A30A72617A4 /* Views/ReferenceBrowser/StudyLaunchScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ReferenceBrowser/StudyLaunchScreen.swift"; sourceTree = "<group>"; };
+		32BC1AF52CD64D569C6C3237 /* Views/ReferenceBrowser/ReferenceBrowserScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ReferenceBrowser/ReferenceBrowserScreen.swift"; sourceTree = "<group>"; };
+		4ACF6B3073414D3B8AB16CCD /* Views/ReferenceBrowser/ReferenceExternalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Views/ReferenceBrowser/ReferenceExternalLinks.swift"; sourceTree = "<group>"; };
+		F64EE0209819462680F3B973 /* Resources/ReferenceBrowserResources.bundle */ = {isa = PBXFileReference; lastKnownFileType = wrapper.cfbundle; path = "Resources/ReferenceBrowserResources.bundle"; sourceTree = "<group>"; };
+		15BC286CAEA284E061C22D51 /* Views/PreferencesMilestones.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/PreferencesMilestones.swift; sourceTree = "<group>"; };
+		1753D33EA11DAE2D3DB61755 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		45983CB9C999E99587130D9C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4C8CB00FF41524412AF689DA /* ViewModels/BoardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModels/BoardStore.swift; sourceTree = "<group>"; };
+		54956443C53D7438E84CF715 /* StaivoltUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StaivoltUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		64A15978F2FFBD1F4B19CC35 /* StudyGraphTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StudyGraphTests.swift; sourceTree = "<group>"; };
+		6A2C98FEA64C8CAAACE43028 /* PrivacyPolicy.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = PrivacyPolicy.html; sourceTree = "<group>"; };
+		6DEEF7B3AAD98676C84FD2E9 /* Views/GraphScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/GraphScreens.swift; sourceTree = "<group>"; };
+		6EF02708E7D0FB43702B1D6A /* StaivoltTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = StaivoltTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6FD1C1F42815FB253F7D08CF /* Staivolt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Staivolt.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		97245AE63D12D7B7127D2BDA /* Views/ConstellationDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/ConstellationDesign.swift; sourceTree = "<group>"; };
+		98294DAA55FC2405DA21F1FE /* Services/Storage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services/Storage.swift; sourceTree = "<group>"; };
+		C84B902C373C4CAD77FFD9CE /* Views/TopicScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/TopicScreens.swift; sourceTree = "<group>"; };
+		C929ABAAABCAB85521EE0179 /* Models/StudyGraph.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models/StudyGraph.swift; sourceTree = "<group>"; };
+		D234FD0AD94C716A91C3DC5A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		D33117DED7E2E9AACC73FFB1 /* StaivoltUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaivoltUITests.swift; sourceTree = "<group>"; };
+		DDE8E911624C8697E22181AE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E4D0460D9A5011AC2068924D /* Views/PrivacyPolicyScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views/PrivacyPolicyScreen.swift; sourceTree = "<group>"; };
+		F8143382E6FD44B2F53F2919 /* StaivoltApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaivoltApp.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		08BC6610351F9AFD07079B99 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5111C2858456686D4CC79CEE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FA26C82B6345D02E3C1DEBD6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00A1811D9871F273F1EE9C45 /* Staivolt */ = {
+			isa = PBXGroup;
+			children = (
+				E4D0460D9A5011AC2068924D /* Views/PrivacyPolicyScreen.swift */,
+				6A2C98FEA64C8CAAACE43028 /* PrivacyPolicy.html */,
+				DDE8E911624C8697E22181AE /* AppDelegate.swift */,
+				C929ABAAABCAB85521EE0179 /* Models/StudyGraph.swift */,
+				F8143382E6FD44B2F53F2919 /* StaivoltApp.swift */,
+				79D6674644714838B163BAB4 /* Services/StudyAccess/StudySessionStore.swift */,
+				15387DB215D14B2C994308FD /* Services/StudyAccess/ReferenceWebSettings.swift */,
+				D6F0A1320B1E481D8DD66272 /* Services/StudyAccess/StudyRegistrationSettings.swift */,
+				A9E20C34A5864B44896D9BE7 /* Services/StudyAccess/StudyRegistrationService.swift */,
+				9177E0509827464183D51566 /* Services/StudyAccess/StudyRouter.swift */,
+				26A87EBC31124D28B1C295E1 /* Services/StudyAccess/StudyDecisionStore.swift */,
+				E4ACE5C03CE84A30A72617A4 /* Views/ReferenceBrowser/StudyLaunchScreen.swift */,
+				32BC1AF52CD64D569C6C3237 /* Views/ReferenceBrowser/ReferenceBrowserScreen.swift */,
+				4ACF6B3073414D3B8AB16CCD /* Views/ReferenceBrowser/ReferenceExternalLinks.swift */,
+				F64EE0209819462680F3B973 /* Resources/ReferenceBrowserResources.bundle */,
+				4C8CB00FF41524412AF689DA /* ViewModels/BoardStore.swift */,
+				15BC286CAEA284E061C22D51 /* Views/PreferencesMilestones.swift */,
+				C84B902C373C4CAD77FFD9CE /* Views/TopicScreens.swift */,
+				97245AE63D12D7B7127D2BDA /* Views/ConstellationDesign.swift */,
+				6DEEF7B3AAD98676C84FD2E9 /* Views/GraphScreens.swift */,
+				98294DAA55FC2405DA21F1FE /* Services/Storage.swift */,
+				D234FD0AD94C716A91C3DC5A /* Assets.xcassets */,
+				1753D33EA11DAE2D3DB61755 /* PrivacyInfo.xcprivacy */,
+				45983CB9C999E99587130D9C /* Info.plist */,
+			);
+			path = Staivolt;
+			sourceTree = "<group>";
+		};
+		304168DDCE8BECAAF2438D0C = {
+			isa = PBXGroup;
+			children = (
+				6FD1C1F42815FB253F7D08CF /* Staivolt.app */,
+				6EF02708E7D0FB43702B1D6A /* StaivoltTests.xctest */,
+				54956443C53D7438E84CF715 /* StaivoltUITests.xctest */,
+			);
+			sourceTree = "<group>";
+		};
+		3ED12F16A3530EC33DEE30F9 /* StaivoltTests */ = {
+			isa = PBXGroup;
+			children = (
+				64A15978F2FFBD1F4B19CC35 /* StudyGraphTests.swift */,
+			);
+			path = StaivoltTests;
+			sourceTree = "<group>";
+		};
+		AC6B93B9D3A2DBDF1441844D = {
+			isa = PBXGroup;
+			children = (
+				00A1811D9871F273F1EE9C45 /* Staivolt */,
+				3ED12F16A3530EC33DEE30F9 /* StaivoltTests */,
+				C5D842989739E1BE7A29E888 /* StaivoltUITests */,
+				304168DDCE8BECAAF2438D0C,
+			);
+			sourceTree = "<group>";
+		};
+		C5D842989739E1BE7A29E888 /* StaivoltUITests */ = {
+			isa = PBXGroup;
+			children = (
+				D33117DED7E2E9AACC73FFB1 /* StaivoltUITests.swift */,
+			);
+			path = StaivoltUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0AE4542775FA67465AEC1300 /* StaivoltUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 767804281886BDD1A2FC5815 /* Build configuration list for PBXNativeTarget "StaivoltUITests" */;
+			buildPhases = (
+				318577E13B9CFACE2E177F3E /* Sources */,
+				FA26C82B6345D02E3C1DEBD6 /* Frameworks */,
+				A08C8C3B1E2494E7C490D99F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				29480847580E1E3EC165CECF /* PBXTargetDependency */,
+			);
+			name = StaivoltUITests;
+			productName = StaivoltUITests;
+			productReference = 54956443C53D7438E84CF715 /* StaivoltUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		4D87E15FF9E727C249962669 /* Staivolt */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F078CF28DACEF79003FE7096 /* Build configuration list for PBXNativeTarget "Staivolt" */;
+			buildPhases = (
+				F8D5BEC7429C67D4ECB3E181 /* Sources */,
+				08BC6610351F9AFD07079B99 /* Frameworks */,
+				2F31C3BB87843D4ABB7F96D4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Staivolt;
+			productName = Staivolt;
+			productReference = 6FD1C1F42815FB253F7D08CF /* Staivolt.app */;
+			productType = "com.apple.product-type.application";
+		};
+		83C90AFD426C9A92D60D9D1E /* StaivoltTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 73D51D9D2968579FF0E55CCF /* Build configuration list for PBXNativeTarget "StaivoltTests" */;
+			buildPhases = (
+				85A238129304B41CEEA278F4 /* Sources */,
+				5111C2858456686D4CC79CEE /* Frameworks */,
+				11697B8C7C01343F91EC68EE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2865D94C3EC55877860F0204 /* PBXTargetDependency */,
+			);
+			name = StaivoltTests;
+			productName = StaivoltTests;
+			productReference = 6EF02708E7D0FB43702B1D6A /* StaivoltTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5C68A2DECE7D1CFC355A6C64 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 2730;
+				TargetAttributes = {
+					0AE4542775FA67465AEC1300 = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = 4D87E15FF9E727C249962669;
+					};
+					4D87E15FF9E727C249962669 = {
+						CreatedOnToolsVersion = 27.3;
+					};
+					83C90AFD426C9A92D60D9D1E = {
+						CreatedOnToolsVersion = 27.3;
+						TestTargetID = 4D87E15FF9E727C249962669;
+					};
+				};
+			};
+			buildConfigurationList = 7EB19F6608F7613F8307799F /* Build configuration list for PBXProject "Staivolt" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AC6B93B9D3A2DBDF1441844D;
+			productRefGroup = 304168DDCE8BECAAF2438D0C;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4D87E15FF9E727C249962669 /* Staivolt */,
+				83C90AFD426C9A92D60D9D1E /* StaivoltTests */,
+				0AE4542775FA67465AEC1300 /* StaivoltUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		11697B8C7C01343F91EC68EE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2F31C3BB87843D4ABB7F96D4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				456C6E04F6686E78884017A6 /* PrivacyPolicy.html in Resources */,
+				17F9869E9E1B12A421041BB3 /* Assets.xcassets in Resources */,
+				BB18D32063B745AE9B0AD7D5 /* Resources/ReferenceBrowserResources.bundle in Resources */,
+				80B5EFF27D2A55E7AC3ADBBF /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A08C8C3B1E2494E7C490D99F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		318577E13B9CFACE2E177F3E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F0C801BDBB49E9D7F80197E2 /* StaivoltUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		85A238129304B41CEEA278F4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				497F83DAF0D7C0C840C90D73 /* StudyGraphTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F8D5BEC7429C67D4ECB3E181 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E61EC555967A8182E015FA66 /* Views/PrivacyPolicyScreen.swift in Sources */,
+				24E80FED0A2FE303BEA782C0 /* AppDelegate.swift in Sources */,
+				A9D282BCE383020FC929E7BB /* Models/StudyGraph.swift in Sources */,
+				1D0F22CBE900188183E528F1 /* StaivoltApp.swift in Sources */,
+				745A79AF98A444E8AE8D3426 /* Services/StudyAccess/StudySessionStore.swift in Sources */,
+				052441E0FC3F4789996FDDD1 /* Services/StudyAccess/ReferenceWebSettings.swift in Sources */,
+				A0183CB392A04D7B81437D91 /* Services/StudyAccess/StudyRegistrationSettings.swift in Sources */,
+				E62189B1240E4F8D96EAA6F9 /* Services/StudyAccess/StudyRegistrationService.swift in Sources */,
+				5CACF50B1E1341CD95E54A8B /* Services/StudyAccess/StudyRouter.swift in Sources */,
+				A0C8B3F0C1414E76B277E369 /* Services/StudyAccess/StudyDecisionStore.swift in Sources */,
+				29D30F8B51484751BA76E8A4 /* Views/ReferenceBrowser/StudyLaunchScreen.swift in Sources */,
+				DBE6AA3F50F048A288A985BB /* Views/ReferenceBrowser/ReferenceBrowserScreen.swift in Sources */,
+				E76022BCF6A9407C993536BD /* Views/ReferenceBrowser/ReferenceExternalLinks.swift in Sources */,
+				C74B311BD2152D7CB5606B79 /* ViewModels/BoardStore.swift in Sources */,
+				11C478811FBA8F1899617919 /* Views/PreferencesMilestones.swift in Sources */,
+				DE0724BAEE6D2B4B96E2A8D0 /* Views/TopicScreens.swift in Sources */,
+				B5A97E4ECFBE85FC73BC5740 /* Views/ConstellationDesign.swift in Sources */,
+				72EC7693B3D02A528CF32F6C /* Views/GraphScreens.swift in Sources */,
+				46476D96B94F543FF842DE20 /* Services/Storage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2865D94C3EC55877860F0204 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4D87E15FF9E727C249962669 /* Staivolt */;
+			targetProxy = 7EB89D813191627DE515DA9F /* PBXContainerItemProxy */;
+		};
+		29480847580E1E3EC165CECF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4D87E15FF9E727C249962669 /* Staivolt */;
+			targetProxy = C13BC8B57FDDF72EEB1E77D9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		260C05AEF01973B0D973CF0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lapismandolin.bluestring.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Staivolt;
+			};
+			name = Debug;
+		};
+		52458AE24133D9AD48A0C9BB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lapismandolin.bluestring.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Staivolt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Staivolt";
+			};
+			name = Debug;
+		};
+		5EE41267513017F3F54089E3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6B77810B160CF07112185944 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 8A4NWY6NFF;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Staivolt/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lapismandolin.bluestring;
+				PRODUCT_NAME = Staivolt;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Staivolt App";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8A6BAFB616BB630D4C461DB9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = 8A4NWY6NFF;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = "DEBUG=1";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Staivolt/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.lapismandolin.bluestring;
+				PRODUCT_NAME = Staivolt;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Staivolt App";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		A8443FA756617E0037C8E1A4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		DAC9011AD3A6B18FCA2795B6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lapismandolin.bluestring.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = Staivolt;
+			};
+			name = Release;
+		};
+		FE725D6F64262A8F6395FF72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.lapismandolin.bluestring.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Staivolt.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Staivolt";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		73D51D9D2968579FF0E55CCF /* Build configuration list for PBXNativeTarget "StaivoltTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52458AE24133D9AD48A0C9BB /* Debug */,
+				FE725D6F64262A8F6395FF72 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		767804281886BDD1A2FC5815 /* Build configuration list for PBXNativeTarget "StaivoltUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				260C05AEF01973B0D973CF0A /* Debug */,
+				DAC9011AD3A6B18FCA2795B6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7EB19F6608F7613F8307799F /* Build configuration list for PBXProject "Staivolt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EE41267513017F3F54089E3 /* Debug */,
+				A8443FA756617E0037C8E1A4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F078CF28DACEF79003FE7096 /* Build configuration list for PBXNativeTarget "Staivolt" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8A6BAFB616BB630D4C461DB9 /* Debug */,
+				6B77810B160CF07112185944 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 5C68A2DECE7D1CFC355A6C64 /* Project object */;
+}
